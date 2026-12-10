@@ -1,16 +1,26 @@
-## Hi there 👋
+# 안녕하세요, rosie-st12입니다 👋
 
-<!--
-**rosie-st12/rosie-st12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+저는 ○○대학교 ○○연구실에서 ○○을 연구하는 ○○입니다.
 
-Here are some ideas to get you started:
+주로 볼트 체결부의 동특성과 구조 진동 모델링을 다룹니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 연구와 작업
+
+### 🔩 볼트 체결부 연구
+체결 토크가 구조물의 진동 특성에 미치는 영향을 연구합니다.
+- [bolting_torque](https://github.com/rosie-st12/bolting_torque) - 체결 토크에 따른 진동 특성 변화 추정과 볼팅 모델링
+
+### 🧪 연구실 프로젝트
+○○연구실에서 참여한 과제입니다.
+- [프로젝트 이름](링크) - 한 줄 설명
+
+### 💻 코드와 도구
+연구하면서 만든 스크립트와 도구입니다.
+- [저장소 이름](링크) - 한 줄 설명
+
+### 📝 논문과 발표
+- [제목](링크) - 학회 또는 학술지, 연도
+
+## 📫 연락처
+- 이메일: ○○@○○
+- 소속: ○○대학교 ○○연구실

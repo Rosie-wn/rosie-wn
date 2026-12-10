@@ -8,11 +8,11 @@
 
 ### 💥 브라켓 건전성 추적 연구
 기저 랜덤 진동 하, 브라켓 시스템의 Fatigue 추적을 위한 Health Index 설계
-- [Ph15-7 Mo bracket]() - 구체적인 상태를 표현하는 HI 설계
+- [Ph15-7 Mo bracket](https://github.com/Rosie-wn/Ph15-7-Mo-bracket) - 구체적인 상태를 표현하는 HI 설계
 
 ### 🔩 볼트 체결부 연구
 체결 토크가 구조물의 진동 특성에 미치는 영향을 연구합니다.
-- [bolting_torque](https://github.com/rosie-st12/bolting_torque) - 체결 토크에 따른 진동 특성 변화 추정과 볼팅 모델링
+- [bolting_torque](https://github.com/Rosie-wn/bolting_torque) - 체결 토크에 따른 진동 특성 변화 추정과 볼팅 모델링
 
 ### 🧪 연구실 프로젝트
 
